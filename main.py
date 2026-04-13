@@ -11,8 +11,8 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix="ROUTER_")
 
-    gpu_instance_url: str = "http://localhost:8001"
-    tpu_instance_url: str = "http://localhost:8002"
+    gpu_instance_url: str = "http://204.12.163.236:8001"
+    tpu_instance_url: str = "http://34.59.255.104:8002"
     host: str = "0.0.0.0"
     port: int = 8000
 
